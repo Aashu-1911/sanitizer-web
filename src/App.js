@@ -631,7 +631,7 @@ function VideoSection() {
           See it in action
         </h2>
         <p style={{ color: C.muted, fontSize: "0.97rem", marginBottom: "2rem", lineHeight: 1.7 }}>
-          A step-by-step production walkthrough of the WHO hand sanitizer formula.
+          Watch our production walkthrough directly on this page.
         </p>
 
         <div
@@ -649,8 +649,8 @@ function VideoSection() {
           {playing ? (
             <iframe
               width="100%" height="100%"
-              src="https://www.youtube.com/embed/IisgnbMfKvI?autoplay=1"
-              title="WHO hand sanitizer walkthrough"
+              src="https://drive.google.com/file/d/1jIiA6twbCw1PZEi4TXSojAUYs-V0__ty/preview"
+              title="Production walkthrough video"
               allow="autoplay; encrypted-media"
               allowFullScreen
               style={{ border: "none", display: "block" }}
@@ -664,7 +664,7 @@ function VideoSection() {
                 display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: "0.75rem",
               }}>
                 <BeakerGraphic size={60} fillPct={0.8} color="#fff" />
-                <div style={{ color: "#B3D9F7", fontSize: "0.88rem", fontWeight: 300 }}>WHO Hand Sanitizer — Production Guide</div>
+                <div style={{ color: "#B3D9F7", fontSize: "0.88rem", fontWeight: 300 }}>Production Walkthrough Video</div>
               </div>
               {/* Play overlay */}
               <div style={{
